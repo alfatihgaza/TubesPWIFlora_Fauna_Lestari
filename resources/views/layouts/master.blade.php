@@ -13,17 +13,16 @@
     <title>Hello, world!</title>
 </head>
 
-<body>
+<body class="d-flex flex-column min-vh-100">
     @include('layouts.navbar')
     
-    <div class="container mt-3">
+    <div class="container mt-3 mb-4 flex-grow-1">
         {{-- isi konten --}}
         @yield('content')
     </div>
 
     @include('layouts.footer')
 
-    <!-- Bootstrap Bundle JS (dengan Popper) -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous">
     </script>
