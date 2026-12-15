@@ -217,7 +217,7 @@
     <footer class="footer-custom text-center">
         <div class="container">
             <p class="mb-1 titan-title" style="font-size: 0.95rem;">
-                &copy; {{ date('Y') }} Tubes PWI - Flora &amp; Fauna Dilindungi di Indonesia
+                &copy; {{ date('Y') }} Tubes PWI - Flora &amp; Fauna Lestari.
             </p>
             <small style="color: var(--color-sage);">Dikembangkan menggunakan Laravel &amp; Unity Engine</small>
         </div>

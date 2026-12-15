@@ -4,7 +4,6 @@
 
 @push('styles')
 <style>
-    /* Hero Banner Full-Width & Full-Screen Responsif */
     .hero-section {
         background: linear-gradient(rgba(110, 53, 17, 0.72), rgba(42, 58, 18, 0.82)), 
                     url("{{ asset('images/BG1.jpg') }}") center/cover no-repeat;
@@ -186,7 +185,7 @@
         </div>
     </section>
 
-    <!-- 3. FITUR UTAMA SECTION (Grid ala Titan) -->
+    <!-- 3. FITUR UTAMA SECTION 
     <section id="fitur" class="section-padding bg-sage-soft">
         <div class="container text-center">
             <h2 class="fw-bold section-heading">Fitur Utama Aplikasi</h2>
