@@ -5,6 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>@yield('title', 'Flora & Fauna Dilindungi Indonesia')</title>
     
+    <!-- Favicon Website -->
+    <link rel="icon" type="image/png" href="{{ asset('images/LogoWeb.png') }}">
+    <link rel="apple-touch-icon" href="{{ asset('images/LogoWeb.png') }}">
+
     <!-- Bootstrap 5 CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <!-- Bootstrap Icons -->
@@ -50,6 +54,16 @@
             color: var(--color-cream);
             font-weight: 700;
             font-size: clamp(1.05rem, 2.5vw, 1.4rem);
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .navbar-brand-logo {
+            width: 36px;
+            height: 36px;
+            object-fit: contain;
+            border-radius: 6px;
         }
 
         .navbar-custom .nav-link {
@@ -145,7 +159,8 @@
     <nav class="navbar navbar-expand-lg navbar-custom sticky-top">
         <div class="container">
             <a class="navbar-brand" href="{{ url('/') }}">
-                <i class="bi bi-tree-fill me-2" style="color: var(--color-sage);"></i>FLORA &amp; FAUNA LESTARI
+                <img src="{{ asset('images/LogoWeb.png') }}" alt="Logo Flora &amp; Fauna Lestari" class="navbar-brand-logo">
+                <span>FLORA &amp; FAUNA LESTARI</span>
             </a>
             <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon" style="filter: invert(1);"></span>
