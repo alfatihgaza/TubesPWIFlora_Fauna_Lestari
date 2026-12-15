@@ -47,6 +47,7 @@
         width: 135px;
         height: 135px;
         object-fit: cover;
+        object-position: center top;
         border-radius: 50%;
         border: 4px solid var(--color-brown);
         box-shadow: 0 4px 12px rgba(42, 58, 18, 0.2);
@@ -183,10 +184,9 @@
                 <h3 class="fw-bold section-heading">Tim Pengembang Proyek (3 Anggota)</h3>
 
                 @php
-                    // Silakan sesuaikan data nama file foto, nama, NIM, jobdesk, dan email anggota di bawah ini
                     $anggotaKelompok = [
                         [
-                            'foto'    => 'images/anggota1.jpg',
+                            'foto'    => 'images/JullProfile.png',
                             'nama'    => 'Gaza Orluq Al Fatih',
                             'nim'     => '707082400095',
                             'kelas'   => 'D4SM-48-04',
@@ -194,20 +194,20 @@
                             'email'   => 'gazaorluqalfatih@student.telkomuniversity.ac.id',
                         ],
                         [
-                            'foto'    => 'images/anggota2.jpg',
+                            'foto'    => 'images/RaihanProfile.png',
+                            'nama'    => 'Raihan Muhammad Jiryan',
+                            'nim'     => '707082400009',
+                            'kelas'   => 'D4SM-48-04',
+                            'jobdesk' => 'Asset 3D Flora Fauna Designer',
+                            'email'   => 'raihanmuhammadjiryan@student.telkomuniversity.ac.id',
+                        ],
+                        [
+                            'foto'    => 'images/KiiProfile.png',
                             'nama'    => 'Muhammad Rifki Nawawi',
                             'nim'     => '7070824500112',
                             'kelas'   => 'D4SM-48-04',
                             'jobdesk' => 'Unity AR Developer',
                             'email'   => 'muhammadrifkinawawi@student.telkomuniversity.ac.id',
-                        ],
-                        [
-                            'foto'    => 'images/anggota3.jpg',
-                            'nama'    => 'Raihan Muhammad JIryan',
-                            'nim'     => '707082400009',
-                            'kelas'   => 'D4SM-48-04',
-                            'jobdesk' => 'Asset 3D Flora Fauna Designer',
-                            'email'   => 'raihanmuhammadjiryandata-flora-fauna.blade.php@student.telkomuniversity.ac.id',
                         ],
                     ];
                 @endphp
